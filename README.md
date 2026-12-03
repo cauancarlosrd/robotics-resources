@@ -13,5 +13,6 @@ A compilation of resources related to various fields in Robotics. Created initia
 - Isaac Lab
 - MuJoCo
 - GTSAM
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - Awesome Robotics
 - Robotics Resources
